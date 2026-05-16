@@ -1,0 +1,103 @@
+
+==================================================
+MANUEL COLEMAN
+==================================================
+
+Email:
+elizabeth87@example.com
+
+Phone:
+001-486-786-1737x62811
+
+Location:
+Victorland, Georgia
+
+Job Title:
+Full Stack Developer
+
+Total Experience:
+12 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Full Stack Developer with 12+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Docker, Terraform, Kubernetes, MongoDB, JavaScript
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Docker, Terraform, Kubernetes, MongoDB, JavaScript, SQL, Node.js, Python
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Full Stack Developer | Infosys
+2014 - 2016
+
+Responsibilities:
+- Implemented CI/CD automation pipelines
+- Built cloud-native microservices architecture
+- Implemented infrastructure-as-code using Terraform
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Martin, Jones and Rivera University
+
+Graduation Year:
+2022
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- AWS Certified Solutions Architect
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

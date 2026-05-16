@@ -1,0 +1,123 @@
+
+==================================================
+JENNIFER WARD
+==================================================
+
+Email:
+jsimmons@example.com
+
+Phone:
+2996670157
+
+Location:
+Lake Michael, Zambia
+
+Job Title:
+Frontend Developer
+
+Total Experience:
+7 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Frontend Developer with 7+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in HTML, Angular, Node.js, CSS, Next.js
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+HTML, Angular, Node.js, CSS, Next.js, Redux, JavaScript, TypeScript, AWS
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Frontend Developer | Capgemini
+2019 - 2022
+
+Responsibilities:
+- Optimized Kubernetes cluster performance
+- Improved API performance and scalability
+- Integrated AI-powered recommendation systems
+
+
+Frontend Developer | Accenture
+2022 - 2023
+
+Responsibilities:
+- Developed secure authentication systems
+- Improved API performance and scalability
+- Integrated AI-powered recommendation systems
+
+
+Frontend Developer | Cognizant
+2023 - 2026
+
+Responsibilities:
+- Migrated legacy applications to cloud infrastructure
+- Optimized Kubernetes cluster performance
+- Integrated AI-powered recommendation systems
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Austin, Smith and Bennett University
+
+Graduation Year:
+2014
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Google Professional Cloud Architect
+- Certified Kubernetes Administrator
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

@@ -1,0 +1,105 @@
+
+==================================================
+EMMA MORENO
+==================================================
+
+Email:
+barnesdavid@example.net
+
+Phone:
+(386)613-5151
+
+Location:
+Sethtown, Jamaica
+
+Job Title:
+DevOps Engineer
+
+Total Experience:
+15 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven DevOps Engineer with 15+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in CI/CD, PowerShell, Jenkins, Python, Azure
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+CI/CD, PowerShell, Jenkins, Python, Azure, Docker, Terraform
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+DevOps Engineer | Google
+2011 - 2014
+
+Responsibilities:
+- Developed secure authentication systems
+- Optimized Kubernetes cluster performance
+- Built cloud-native microservices architecture
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Walker-Hall University
+
+Graduation Year:
+2019
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- HashiCorp Terraform Associate
+- Google Professional Cloud Architect
+- Certified Kubernetes Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

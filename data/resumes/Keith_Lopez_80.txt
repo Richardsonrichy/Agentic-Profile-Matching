@@ -1,0 +1,103 @@
+
+==================================================
+KEITH LOPEZ
+==================================================
+
+Email:
+djohnson@example.net
+
+Phone:
+587.852.6894x109
+
+Location:
+Pamelaburgh, South Georgia and the South Sandwich Islands
+
+Job Title:
+Cloud Engineer
+
+Total Experience:
+11 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Cloud Engineer with 11+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Azure, Docker, Python, Kubernetes, Monitoring
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Azure, Docker, Python, Kubernetes, Monitoring, Cloud Security, Terraform, AWS, DevOps
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Cloud Engineer | Wipro
+2015 - 2016
+
+Responsibilities:
+- Improved API performance and scalability
+- Implemented infrastructure-as-code using Terraform
+- Developed scalable enterprise applications
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Williams-Walton University
+
+Graduation Year:
+2014
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- HashiCorp Terraform Associate
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

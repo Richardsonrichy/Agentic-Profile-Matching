@@ -1,0 +1,114 @@
+
+==================================================
+ANTHONY CAMPBELL
+==================================================
+
+Email:
+brenda82@example.net
+
+Phone:
+406.791.8031x33684
+
+Location:
+Lake Carolchester, Congo
+
+Job Title:
+Backend Developer
+
+Total Experience:
+7 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Backend Developer with 7+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Python, Java, Node.js, Linux, REST API
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Python, Java, Node.js, Linux, REST API, SQL
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Backend Developer | TCS
+2019 - 2023
+
+Responsibilities:
+- Optimized Kubernetes cluster performance
+- Created real-time analytics dashboards
+- Improved API performance and scalability
+
+
+Backend Developer | Capgemini
+2023 - 2026
+
+Responsibilities:
+- Migrated legacy applications to cloud infrastructure
+- Implemented CI/CD automation pipelines
+- Developed secure authentication systems
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Wheeler-Johnson University
+
+Graduation Year:
+2021
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Docker Certified Associate
+- HashiCorp Terraform Associate
+- Certified Kubernetes Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

@@ -1,0 +1,122 @@
+
+==================================================
+RENEE WALKER
+==================================================
+
+Email:
+kevin85@example.org
+
+Phone:
+(337)403-2786x698
+
+Location:
+Mcclainville, Martinique
+
+Job Title:
+DevOps Engineer
+
+Total Experience:
+7 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven DevOps Engineer with 7+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in AWS, Python, PowerShell, Terraform, Linux
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+AWS, Python, PowerShell, Terraform, Linux, Jenkins, CI/CD, Azure
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+DevOps Engineer | Accenture
+2019 - 2020
+
+Responsibilities:
+- Developed secure authentication systems
+- Improved API performance and scalability
+- Optimized Kubernetes cluster performance
+
+
+DevOps Engineer | IBM
+2020 - 2021
+
+Responsibilities:
+- Migrated legacy applications to cloud infrastructure
+- Optimized Kubernetes cluster performance
+- Improved API performance and scalability
+
+
+DevOps Engineer | TCS
+2021 - 2025
+
+Responsibilities:
+- Migrated legacy applications to cloud infrastructure
+- Integrated AI-powered recommendation systems
+- Implemented CI/CD automation pipelines
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Fletcher, Lane and Henson University
+
+Graduation Year:
+2021
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Docker Certified Associate
+- Certified Kubernetes Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

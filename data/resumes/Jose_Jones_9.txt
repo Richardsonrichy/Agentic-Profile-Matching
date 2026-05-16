@@ -1,0 +1,113 @@
+
+==================================================
+JOSE JONES
+==================================================
+
+Email:
+wilsonsandy@example.org
+
+Phone:
+001-584-652-5406x056
+
+Location:
+Lake Lisaberg, Holy See (Vatican City State)
+
+Job Title:
+AI Engineer
+
+Total Experience:
+6 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven AI Engineer with 6+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in AI, LangChain, TensorFlow, Machine Learning, Python
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+AI, LangChain, TensorFlow, Machine Learning, Python, PyTorch, AWS, Vector Databases, LLMs
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+AI Engineer | IBM
+2020 - 2022
+
+Responsibilities:
+- Developed secure authentication systems
+- Created real-time analytics dashboards
+- Improved API performance and scalability
+
+
+AI Engineer | IBM
+2022 - 2023
+
+Responsibilities:
+- Developed scalable enterprise applications
+- Created real-time analytics dashboards
+- Migrated legacy applications to cloud infrastructure
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Elliott-Gibson University
+
+Graduation Year:
+2018
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- HashiCorp Terraform Associate
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

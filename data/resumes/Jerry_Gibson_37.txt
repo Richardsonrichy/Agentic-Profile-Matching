@@ -1,0 +1,113 @@
+
+==================================================
+JERRY GIBSON
+==================================================
+
+Email:
+aaronsanchez@example.org
+
+Phone:
+555.218.4272x24325
+
+Location:
+Mariehaven, Bhutan
+
+Job Title:
+Full Stack Developer
+
+Total Experience:
+15 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Full Stack Developer with 15+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in React, Docker, JavaScript, Python, Terraform
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+React, Docker, JavaScript, Python, Terraform, MongoDB, SQL, Node.js
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Full Stack Developer | Wipro
+2011 - 2014
+
+Responsibilities:
+- Implemented CI/CD automation pipelines
+- Improved API performance and scalability
+- Migrated legacy applications to cloud infrastructure
+
+
+Full Stack Developer | TCS
+2014 - 2018
+
+Responsibilities:
+- Optimized Kubernetes cluster performance
+- Implemented infrastructure-as-code using Terraform
+- Integrated AI-powered recommendation systems
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Baker-Dawson University
+
+Graduation Year:
+2022
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- AWS Certified Solutions Architect
+- Certified Kubernetes Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

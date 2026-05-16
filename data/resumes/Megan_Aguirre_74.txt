@@ -1,0 +1,123 @@
+
+==================================================
+MEGAN AGUIRRE
+==================================================
+
+Email:
+catherine31@example.net
+
+Phone:
+815-439-6922x088
+
+Location:
+Stephenchester, Brunei Darussalam
+
+Job Title:
+Data Scientist
+
+Total Experience:
+14 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Data Scientist with 14+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Statistics, TensorFlow, NumPy, Data Visualization, Pandas
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Statistics, TensorFlow, NumPy, Data Visualization, Pandas, AI
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Data Scientist | Amazon
+2012 - 2015
+
+Responsibilities:
+- Improved API performance and scalability
+- Migrated legacy applications to cloud infrastructure
+- Built cloud-native microservices architecture
+
+
+Data Scientist | Capgemini
+2015 - 2019
+
+Responsibilities:
+- Integrated AI-powered recommendation systems
+- Migrated legacy applications to cloud infrastructure
+- Optimized Kubernetes cluster performance
+
+
+Data Scientist | Google
+2019 - 2022
+
+Responsibilities:
+- Developed secure authentication systems
+- Improved API performance and scalability
+- Migrated legacy applications to cloud infrastructure
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Torres-Small University
+
+Graduation Year:
+2013
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Microsoft Azure Administrator
+- Docker Certified Associate
+- Google Professional Cloud Architect
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

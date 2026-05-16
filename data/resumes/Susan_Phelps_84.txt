@@ -1,0 +1,104 @@
+
+==================================================
+SUSAN PHELPS
+==================================================
+
+Email:
+tyler74@example.com
+
+Phone:
+447-277-7340
+
+Location:
+Roseborough, Belarus
+
+Job Title:
+Cloud Engineer
+
+Total Experience:
+13 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Cloud Engineer with 13+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Monitoring, Azure, DevOps, Linux, Docker
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Monitoring, Azure, DevOps, Linux, Docker, Terraform
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Cloud Engineer | Infosys
+2013 - 2016
+
+Responsibilities:
+- Migrated legacy applications to cloud infrastructure
+- Developed scalable enterprise applications
+- Improved API performance and scalability
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Allen Inc University
+
+Graduation Year:
+2015
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Certified Kubernetes Administrator
+- HashiCorp Terraform Associate
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

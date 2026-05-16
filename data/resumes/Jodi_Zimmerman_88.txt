@@ -1,0 +1,104 @@
+
+==================================================
+JODI ZIMMERMAN
+==================================================
+
+Email:
+anthonymartin@example.com
+
+Phone:
+404-503-3311x3932
+
+Location:
+Alvaradotown, British Virgin Islands
+
+Job Title:
+Backend Developer
+
+Total Experience:
+1 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Backend Developer with 1+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Azure, REST API, SQL, AWS, MongoDB
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Azure, REST API, SQL, AWS, MongoDB, Linux, Docker, Java, Node.js
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Backend Developer | IBM
+2025 - 2026
+
+Responsibilities:
+- Developed scalable enterprise applications
+- Built cloud-native microservices architecture
+- Migrated legacy applications to cloud infrastructure
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Rosales, Martinez and Forbes University
+
+Graduation Year:
+2017
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Certified Kubernetes Administrator
+- Google Professional Cloud Architect
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

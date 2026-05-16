@@ -1,0 +1,114 @@
+
+==================================================
+KATHERINE MATTHEWS
+==================================================
+
+Email:
+jesus64@example.com
+
+Phone:
+(968)927-7267
+
+Location:
+Riveramouth, Thailand
+
+Job Title:
+Data Scientist
+
+Total Experience:
+15 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Data Scientist with 15+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Statistics, Deep Learning, TensorFlow, NumPy, AI
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Statistics, Deep Learning, TensorFlow, NumPy, AI, SQL, Machine Learning, Python, Data Visualization, Pandas
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Data Scientist | TCS
+2011 - 2015
+
+Responsibilities:
+- Integrated AI-powered recommendation systems
+- Migrated legacy applications to cloud infrastructure
+- Created real-time analytics dashboards
+
+
+Data Scientist | Capgemini
+2015 - 2018
+
+Responsibilities:
+- Developed secure authentication systems
+- Developed scalable enterprise applications
+- Migrated legacy applications to cloud infrastructure
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Russell, Burke and Perez University
+
+Graduation Year:
+2014
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- HashiCorp Terraform Associate
+- AWS Certified Solutions Architect
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

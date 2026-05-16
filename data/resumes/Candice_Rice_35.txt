@@ -1,0 +1,113 @@
+
+==================================================
+CANDICE RICE
+==================================================
+
+Email:
+jerryknox@example.com
+
+Phone:
+(835)877-4358
+
+Location:
+Amyfurt, Trinidad and Tobago
+
+Job Title:
+Backend Developer
+
+Total Experience:
+5 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Backend Developer with 5+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in MongoDB, Python, Linux, REST API, Java
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+MongoDB, Python, Linux, REST API, Java, SQL, Node.js
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Backend Developer | TCS
+2021 - 2025
+
+Responsibilities:
+- Created real-time analytics dashboards
+- Implemented infrastructure-as-code using Terraform
+- Implemented CI/CD automation pipelines
+
+
+Backend Developer | Wipro
+2025 - 2026
+
+Responsibilities:
+- Developed secure authentication systems
+- Integrated AI-powered recommendation systems
+- Developed scalable enterprise applications
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Kelly Inc University
+
+Graduation Year:
+2020
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Docker Certified Associate
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

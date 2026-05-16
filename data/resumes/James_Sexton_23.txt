@@ -1,0 +1,114 @@
+
+==================================================
+JAMES SEXTON
+==================================================
+
+Email:
+austin51@example.net
+
+Phone:
+001-769-240-3551
+
+Location:
+Lake Georgeport, Austria
+
+Job Title:
+Cloud Engineer
+
+Total Experience:
+12 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Cloud Engineer with 12+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Kubernetes, Monitoring, Terraform, Linux, Docker
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Kubernetes, Monitoring, Terraform, Linux, Docker, Azure, DevOps
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Cloud Engineer | Amazon
+2014 - 2016
+
+Responsibilities:
+- Built cloud-native microservices architecture
+- Optimized Kubernetes cluster performance
+- Developed scalable enterprise applications
+
+
+Cloud Engineer | Microsoft
+2016 - 2018
+
+Responsibilities:
+- Improved API performance and scalability
+- Implemented infrastructure-as-code using Terraform
+- Developed scalable enterprise applications
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Stephens and Sons University
+
+Graduation Year:
+2019
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- HashiCorp Terraform Associate
+- AWS Certified Solutions Architect
+- Docker Certified Associate
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

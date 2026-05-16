@@ -1,0 +1,113 @@
+
+==================================================
+TYLER BARRETT
+==================================================
+
+Email:
+ogamble@example.net
+
+Phone:
++1-772-828-9014x94524
+
+Location:
+East Jason, Germany
+
+Job Title:
+Frontend Developer
+
+Total Experience:
+2 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Frontend Developer with 2+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Redux, CSS, Node.js, Angular, AWS
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Redux, CSS, Node.js, Angular, AWS, Next.js, HTML, TypeScript, React, JavaScript
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Frontend Developer | Wipro
+2024 - 2025
+
+Responsibilities:
+- Built cloud-native microservices architecture
+- Integrated AI-powered recommendation systems
+- Developed scalable enterprise applications
+
+
+Frontend Developer | Accenture
+2025 - 2026
+
+Responsibilities:
+- Integrated AI-powered recommendation systems
+- Implemented infrastructure-as-code using Terraform
+- Developed secure authentication systems
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+May, Garrett and Young University
+
+Graduation Year:
+2015
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- HashiCorp Terraform Associate
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

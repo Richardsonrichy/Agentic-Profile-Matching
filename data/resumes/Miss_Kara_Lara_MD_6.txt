@@ -1,0 +1,114 @@
+
+==================================================
+MISS KARA LARA MD
+==================================================
+
+Email:
+jacksonnicole@example.net
+
+Phone:
+900-963-8204
+
+Location:
+Moralesberg, Sierra Leone
+
+Job Title:
+Frontend Developer
+
+Total Experience:
+14 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Frontend Developer with 14+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in React, HTML, Next.js, CSS, AWS
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+React, HTML, Next.js, CSS, AWS, TypeScript, Angular
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Frontend Developer | IBM
+2012 - 2014
+
+Responsibilities:
+- Migrated legacy applications to cloud infrastructure
+- Built cloud-native microservices architecture
+- Developed secure authentication systems
+
+
+Frontend Developer | Wipro
+2014 - 2015
+
+Responsibilities:
+- Created real-time analytics dashboards
+- Developed secure authentication systems
+- Improved API performance and scalability
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Collins, Gaines and Hines University
+
+Graduation Year:
+2021
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Certified Kubernetes Administrator
+- HashiCorp Terraform Associate
+- Google Professional Cloud Architect
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

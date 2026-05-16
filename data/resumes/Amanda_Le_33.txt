@@ -1,0 +1,104 @@
+
+==================================================
+AMANDA LE
+==================================================
+
+Email:
+gibsonelizabeth@example.org
+
+Phone:
+001-840-772-9168
+
+Location:
+East Amy, British Virgin Islands
+
+Job Title:
+Data Scientist
+
+Total Experience:
+1 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Data Scientist with 1+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Deep Learning, AI, Statistics, NumPy, SQL
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Deep Learning, AI, Statistics, NumPy, SQL, TensorFlow
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Data Scientist | Capgemini
+2025 - 2026
+
+Responsibilities:
+- Implemented CI/CD automation pipelines
+- Developed scalable enterprise applications
+- Optimized Kubernetes cluster performance
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Henry, Lambert and Meza University
+
+Graduation Year:
+2017
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- AWS Certified Solutions Architect
+- Certified Kubernetes Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

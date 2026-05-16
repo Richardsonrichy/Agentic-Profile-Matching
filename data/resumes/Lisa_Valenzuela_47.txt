@@ -1,0 +1,112 @@
+
+==================================================
+LISA VALENZUELA
+==================================================
+
+Email:
+richardgarrett@example.com
+
+Phone:
+(858)811-4056x5736
+
+Location:
+Lake Sheila, Vanuatu
+
+Job Title:
+Frontend Developer
+
+Total Experience:
+8 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Frontend Developer with 8+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in CSS, Redux, JavaScript, Angular, React
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+CSS, Redux, JavaScript, Angular, React, Next.js, TypeScript, AWS, Node.js, HTML
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Frontend Developer | Amazon
+2018 - 2021
+
+Responsibilities:
+- Created real-time analytics dashboards
+- Implemented CI/CD automation pipelines
+- Optimized Kubernetes cluster performance
+
+
+Frontend Developer | Microsoft
+2021 - 2024
+
+Responsibilities:
+- Migrated legacy applications to cloud infrastructure
+- Created real-time analytics dashboards
+- Improved API performance and scalability
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Berger, Martin and Hull University
+
+Graduation Year:
+2021
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Google Professional Cloud Architect
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

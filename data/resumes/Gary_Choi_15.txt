@@ -1,0 +1,123 @@
+
+==================================================
+GARY CHOI
+==================================================
+
+Email:
+fordrebecca@example.com
+
+Phone:
+362.919.4878x452
+
+Location:
+Mcphersonstad, Chad
+
+Job Title:
+AI Engineer
+
+Total Experience:
+8 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven AI Engineer with 8+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Python, LLMs, PyTorch, Docker, AWS
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Python, LLMs, PyTorch, Docker, AWS, TensorFlow
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+AI Engineer | Microsoft
+2018 - 2021
+
+Responsibilities:
+- Optimized Kubernetes cluster performance
+- Developed secure authentication systems
+- Implemented infrastructure-as-code using Terraform
+
+
+AI Engineer | Accenture
+2021 - 2022
+
+Responsibilities:
+- Developed scalable enterprise applications
+- Improved API performance and scalability
+- Migrated legacy applications to cloud infrastructure
+
+
+AI Engineer | Amazon
+2022 - 2024
+
+Responsibilities:
+- Implemented infrastructure-as-code using Terraform
+- Developed scalable enterprise applications
+- Created real-time analytics dashboards
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Garcia-Drake University
+
+Graduation Year:
+2017
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- HashiCorp Terraform Associate
+- Certified Kubernetes Administrator
+- AWS Certified Solutions Architect
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

@@ -1,0 +1,105 @@
+
+==================================================
+SHAWN STONE
+==================================================
+
+Email:
+caldwellchad@example.net
+
+Phone:
+(935)873-4069
+
+Location:
+New Gary, Georgia
+
+Job Title:
+Data Scientist
+
+Total Experience:
+3 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Data Scientist with 3+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Python, AI, Machine Learning, Statistics, Deep Learning
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Python, AI, Machine Learning, Statistics, Deep Learning, Pandas
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Data Scientist | IBM
+2023 - 2026
+
+Responsibilities:
+- Implemented infrastructure-as-code using Terraform
+- Implemented CI/CD automation pipelines
+- Created real-time analytics dashboards
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Davis and Sons University
+
+Graduation Year:
+2017
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- AWS Certified Solutions Architect
+- Docker Certified Associate
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

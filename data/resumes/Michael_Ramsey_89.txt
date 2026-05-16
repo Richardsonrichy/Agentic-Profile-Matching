@@ -1,0 +1,112 @@
+
+==================================================
+MICHAEL RAMSEY
+==================================================
+
+Email:
+yshort@example.com
+
+Phone:
+915.841.9652x94947
+
+Location:
+South Carolyn, Sudan
+
+Job Title:
+Backend Developer
+
+Total Experience:
+3 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Backend Developer with 3+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in AWS, MongoDB, REST API, Docker, SQL
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+AWS, MongoDB, REST API, Docker, SQL, Python, Node.js
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Backend Developer | Microsoft
+2023 - 2025
+
+Responsibilities:
+- Integrated AI-powered recommendation systems
+- Created real-time analytics dashboards
+- Developed scalable enterprise applications
+
+
+Backend Developer | Google
+2025 - 2026
+
+Responsibilities:
+- Improved API performance and scalability
+- Migrated legacy applications to cloud infrastructure
+- Integrated AI-powered recommendation systems
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Adams Ltd University
+
+Graduation Year:
+2020
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

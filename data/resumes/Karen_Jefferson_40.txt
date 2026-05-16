@@ -1,0 +1,112 @@
+
+==================================================
+KAREN JEFFERSON
+==================================================
+
+Email:
+kendra64@example.com
+
+Phone:
+520.244.1731x4341
+
+Location:
+Port Cynthia, Uzbekistan
+
+Job Title:
+Backend Developer
+
+Total Experience:
+5 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Backend Developer with 5+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in Node.js, Docker, REST API, MongoDB, AWS
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+Node.js, Docker, REST API, MongoDB, AWS, Python, Linux, Java
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Backend Developer | Microsoft
+2021 - 2025
+
+Responsibilities:
+- Integrated AI-powered recommendation systems
+- Created real-time analytics dashboards
+- Developed secure authentication systems
+
+
+Backend Developer | IBM
+2025 - 2026
+
+Responsibilities:
+- Developed secure authentication systems
+- Created real-time analytics dashboards
+- Optimized Kubernetes cluster performance
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Rowland Inc University
+
+Graduation Year:
+2019
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Docker Certified Associate
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices

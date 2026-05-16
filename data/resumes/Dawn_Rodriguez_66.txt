@@ -1,0 +1,103 @@
+
+==================================================
+DAWN RODRIGUEZ
+==================================================
+
+Email:
+victoriamcfarland@example.com
+
+Phone:
++1-436-226-8492x347
+
+Location:
+Snyderfort, Libyan Arab Jamahiriya
+
+Job Title:
+Frontend Developer
+
+Total Experience:
+10 years
+
+
+==================================================
+PROFESSIONAL SUMMARY
+==================================================
+
+
+Results-driven Frontend Developer with 10+ years
+of experience designing, developing, and maintaining
+enterprise-scale applications and cloud solutions.
+
+Strong expertise in AWS, TypeScript, HTML, Redux, JavaScript
+with hands-on experience in agile development,
+system architecture, DevOps automation,
+and scalable distributed systems.
+
+Proven ability to collaborate with cross-functional teams,
+deliver high-quality software solutions,
+and optimize performance across cloud platforms.
+
+
+
+==================================================
+TECHNICAL SKILLS
+==================================================
+
+AWS, TypeScript, HTML, Redux, JavaScript, Angular, Node.js, CSS, React, Next.js
+
+
+==================================================
+PROFESSIONAL EXPERIENCE
+==================================================
+
+
+
+Frontend Developer | Wipro
+2016 - 2020
+
+Responsibilities:
+- Implemented CI/CD automation pipelines
+- Developed secure authentication systems
+- Improved API performance and scalability
+
+
+
+==================================================
+EDUCATION
+==================================================
+
+Bachelor of Technology in Computer Science
+
+University:
+Johnson, Ruiz and Nguyen University
+
+Graduation Year:
+2019
+
+
+==================================================
+CERTIFICATIONS
+==================================================
+
+- Microsoft Azure Administrator
+
+
+==================================================
+PROJECT HIGHLIGHTS
+==================================================
+
+- Designed highly scalable enterprise solutions
+- Worked with cloud-native distributed systems
+- Improved infrastructure automation efficiency
+- Built secure and resilient production systems
+- Collaborated with cross-functional engineering teams
+
+
+==================================================
+ADDITIONAL INFORMATION
+==================================================
+
+- Strong problem-solving and debugging skills
+- Experience working in Agile/Scrum environments
+- Excellent communication and stakeholder management
+- Familiar with SDLC and DevOps best practices
